@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+xmlns:sec="http://thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Document</title>
+</head>
+<body>
+<h3 th:text="admin"></h3>
+<p sec:authentication="principal.authorities"></p>
+<p sec:authentication="principal.memberDTO.authList"></p>
+<p sec:authentication="principal"></p>
+<p sec:authentication="principal.memberDTO"></p>
+<div>
+    사용자 ID (username) :
+    <p sec:authentication="principal.username"></p>
+</div>
+<div>
+    사용자 username
+    <p sec:authentication="principal.memberDTO.userid"></p>
+</div>
+</body>
+</html>
